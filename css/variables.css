@@ -1,0 +1,39 @@
+:root {
+  /* Paleta MINUTO 90 PRO - Balance Negro, Marino, Blanco y Azul Eléctrico */
+  --color-bg-black: #07090D;
+  --color-bg-navy: #061329;
+  --color-bg-panel: rgba(11, 16, 26, 0.84);
+  --color-bg-panel-solid: #0D1320;
+  --color-bg-strip: rgba(9, 13, 21, 0.92);
+
+  --color-electric-blue: #087BFF;
+  --color-electric-hover: #258EFF;
+  --color-cyan-tech: #00CFFF;
+  --color-glow-blue: 0 0 24px rgba(8, 123, 255, 0.32);
+  --color-glow-cyan: 0 0 20px rgba(0, 207, 255, 0.22);
+
+  --color-text-white: #F4F7FC;
+  --color-text-pure: #FFFFFF;
+  --color-text-soft: rgba(244, 247, 252, 0.78);
+  --color-text-muted: rgba(244, 247, 252, 0.56);
+  --color-text-dark: #07090D;
+
+  --color-border-subtle: rgba(244, 247, 252, 0.12);
+  --color-border-strong: rgba(244, 247, 252, 0.22);
+  --color-border-blue: rgba(8, 123, 255, 0.65);
+  --color-danger: #EF4444;
+  --color-live: #FF3B5C;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+
+  --shadow-card: 0 16px 36px rgba(0, 0, 0, 0.58);
+  --shadow-elevated: 0 26px 60px rgba(0, 0, 0, 0.75);
+  --transition-fast: 0.24s ease;
+  --container-max: 1260px;
+
+  /* Fondo difuminado con estadio */
+  --bg-hero-stadium: url('https://images.unsplash.com/photo-1508098682722-ef99c436da85?auto=format&fit=crop&w=1600&q=80');
+}

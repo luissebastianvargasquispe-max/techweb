@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ingresar | MINUTO 90 PRO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header__container">
+      <button
+        type="button"
+        class="header__burger"
+        id="burger-btn"
+        aria-label="Abrir menú de navegación"
+        aria-expanded="false"
+        aria-controls="main-nav"
+      >
+        ☰
+      </button>
+
+      <a href="index.html" class="header__logo">
+        <span class="header__logo-ball">⚽</span>
+        <span>MINUTO 90</span>
+        <span class="header__logo-badge">PRO</span>
+      </a>
+
+      <nav class="header__nav" id="main-nav" aria-label="Navegación principal">
+        <ul class="header__nav-list">
+          <li><a href="index.html" class="header__nav-link">Inicio</a></li>
+          <li><a href="partidos.html" class="header__nav-link">Partidos destacados</a></li>
+          <li><a href="ligas.html" class="header__nav-link">Ligas y torneos</a></li>
+          <li><a href="equipos.html" class="header__nav-link">Equipos</a></li>
+          <li><a href="noticias.html" class="header__nav-link">Noticias</a></li>
+          <li><a href="favorito.html" class="header__nav-link">Favoritos</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions" id="header-auth">
+        <a href="partidos.html" class="header__search-btn" aria-label="Buscar partidos">🔍</a>
+        <a href="login.html" class="header__btn">👤 Ingresar</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="main auth-main">
+    <section class="auth-card" aria-label="Acceso a la plataforma">
+      <div class="auth-card__brand">
+        <span class="auth-card__title">MINUTO <span>90</span></span>
+        <p class="auth-card__subtitle">SISTEMA DE ACCESO Y GESTIÓN DEPORTIVA</p>
+      </div>
+
+      <div class="auth-tabs" role="tablist">
+        <button type="button" class="auth-tabs__btn auth-tabs__btn--active" id="tab-login" role="tab">
+          Iniciar Sesión
+        </button>
+        <button type="button" class="auth-tabs__btn" id="tab-register" role="tab">
+          Crear Cuenta
+        </button>
+      </div>
+
+      <form class="auth-form" id="form-login">
+        <div class="auth-form__group">
+          <label class="auth-form__label" for="login-email">CORREO ELECTRÓNICO</label>
+          <input
+            type="email"
+            id="login-email"
+            class="auth-form__input"
+            placeholder="admin@minuto90.com"
+            required
+          >
+        </div>
+
+        <div class="auth-form__group">
+          <label class="auth-form__label" for="login-password">CONTRASEÑA / CLAVE</label>
+          <input
+            type="password"
+            id="login-password"
+            class="auth-form__input"
+            placeholder="••••••"
+            required
+          >
+        </div>
+
+        <button type="submit" class="auth-form__submit">INICIAR SESIÓN &rarr;</button>
+      </form>
+
+      <form class="auth-form" id="form-register" style="display: none;">
+        <div class="auth-form__group">
+          <label class="auth-form__label" for="reg-name">NOMBRE COMPLETO</label>
+          <input
+            type="text"
+            id="reg-name"
+            class="auth-form__input"
+            placeholder="Tu nombre"
+            required
+          >
+        </div>
+
+        <div class="auth-form__group">
+          <label class="auth-form__label" for="reg-email">CORREO ELECTRÓNICO</label>
+          <input
+            type="email"
+            id="reg-email"
+            class="auth-form__input"
+            placeholder="aficionado@minuto90.com"
+            required
+          >
+        </div>
+
+        <div class="auth-form__group">
+          <label class="auth-form__label" for="reg-password">CONTRASEÑA / CLAVE</label>
+          <input
+            type="password"
+            id="reg-password"
+            class="auth-form__input"
+            placeholder="Crea una clave"
+            required
+          >
+        </div>
+
+        <button type="submit" class="auth-form__submit">CREAR CUENTA &rarr;</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer footer--compact">
+    <div class="footer__container">
+      <p>&copy; 2026 MINUTO 90 PRO · La Paz, Bolivia</p>
+      <nav class="footer__compact-links" aria-label="Enlaces del pie de página">
+        <a href="index.html" class="footer__compact-link">Inicio</a>
+        <a href="partidos.html" class="footer__compact-link">Partidos</a>
+        <a href="favorito.html" class="footer__compact-link">Favoritos</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
